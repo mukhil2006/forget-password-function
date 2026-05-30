@@ -1,0 +1,11 @@
+{
+  "name": "aetheria-login-signup",
+  "version": "1.0.0",
+  "description": "Premium Login & Signup UI built with HTML, CSS, and JS",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}

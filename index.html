@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aetheria - Premium Login & Signup</title>
+  <meta name="description" content="Access your Aetheria account. Join our next-generation platform for secure and elegant digital experiences.">
+  
+  <!-- Google Fonts - Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient background blobs -->
+  <div class="blob-container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <main class="app-container">
+    <!-- Split Layout Card -->
+    <div class="auth-card" id="authCard">
+      
+      <!-- Left Panel: Brand & Visuals -->
+      <section class="brand-panel">
+        <div class="brand-header">
+          <div class="logo">
+            <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#a855f7" />
+                  <stop offset="100%" stop-color="#6366f1" />
+                </linearGradient>
+              </defs>
+              <rect x="25" y="25" width="50" height="50" rx="15" fill="url(#logoGrad)" transform="rotate(45 50 50)"/>
+              <circle cx="50" cy="50" r="10" fill="#ffffff" />
+            </svg>
+            <span class="logo-text">aetheria</span>
+          </div>
+        </div>
+        
+        <div class="brand-content">
+          <h1 class="brand-title">Create the future, beautifully.</h1>
+          <p class="brand-description">Join our developer ecosystem and unlock state-of-the-art tools designed for modern visual creators.</p>
+          
+          <!-- Testimonial Slider / Highlight Feature -->
+          <div class="feature-slider">
+            <div class="slider-track">
+              <div class="slide active">
+                <div class="stars">
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                  <i data-lucide="star" class="star-icon"></i>
+                </div>
+                <p class="slide-text">"Aetheria has completely transformed our frontend velocity. The UI is exceptionally fast and a pleasure to use every day."</p>
+                <div class="slide-author">
+                  <span class="author-name">Clara Oswald</span>
+                  <span class="author-title">Lead Product Architect</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="brand-footer">
+          <p>© 2026 Aetheria Technologies. All rights reserved.</p>
+        </div>
+      </section>
+
+      <!-- Right Panel: Authentication Forms -->
+      <section class="form-panel">
+        
+        <!-- Toggle Button for Mobile/Tablet Views -->
+        <div class="mobile-logo-header">
+          <div class="logo">
+            <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="25" y="25" width="50" height="50" rx="15" fill="url(#logoGrad)" transform="rotate(45 50 50)"/>
+              <circle cx="50" cy="50" r="10" fill="#ffffff" />
+            </svg>
+            <span class="logo-text">aetheria</span>
+          </div>
+        </div>
+
+        <div class="forms-wrapper">
+          <!-- LOGIN FORM -->
+          <div class="form-container" id="loginContainer">
+            <div class="form-header">
+              <h2 class="form-title">Welcome Back</h2>
+              <p class="form-subtitle">Please enter your details to sign in</p>
+            </div>
+
+            <!-- Social Authentication Buttons -->
+            <div class="social-group">
+              <button type="button" class="btn btn-social" id="googleLogin" aria-label="Sign in with Google">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                  <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                  <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                  <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                </svg>
+                <span>Google</span>
+              </button>
+              <button type="button" class="btn btn-social" id="githubLogin" aria-label="Sign in with GitHub">
+                <i data-lucide="github" class="social-icon"></i>
+                <span>GitHub</span>
+              </button>
+            </div>
+
+            <div class="divider">
+              <span>or sign in with email</span>
+            </div>
+
+            <!-- Login Form Elements -->
+            <form id="loginForm" novalidate>
+              <div class="input-group">
+                <i data-lucide="mail" class="input-icon"></i>
+                <input type="email" id="loginEmail" name="email" required placeholder=" " class="form-input">
+                <label for="loginEmail" class="form-label">Email Address</label>
+                <span class="error-msg" id="loginEmailError"></span>
+              </div>
+
+              <div class="input-group">
+                <i data-lucide="lock" class="input-icon"></i>
+                <input type="password" id="loginPassword" name="password" required placeholder=" " class="form-input">
+                <label for="loginPassword" class="form-label">Password</label>
+                <button type="button" class="btn btn-toggle-password" id="toggleLoginPassword" aria-label="Toggle password visibility">
+                  <i data-lucide="eye" class="eye-icon"></i>
+                </button>
+                <span class="error-msg" id="loginPasswordError"></span>
+              </div>
+
+              <div class="form-options">
+                <label class="checkbox-container">
+                  <input type="checkbox" id="rememberMe" name="remember">
+                  <span class="checkmark"></span>
+                  <span class="checkbox-label">Remember me</span>
+                </label>
+                <a href="#" class="forgot-link" id="forgotPasswordLink">Forgot Password?</a>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="loginSubmitBtn">
+                <span>Sign In</span>
+                <i data-lucide="arrow-right" class="btn-arrow"></i>
+              </button>
+            </form>
+
+            <div class="form-footer">
+              <p>Don't have an account? <a href="#" id="toSignup" class="toggle-link">Create one free</a></p>
+            </div>
+          </div>
+
+          <!-- SIGNUP FORM -->
+          <div class="form-container hidden" id="signupContainer">
+            <div class="form-header">
+              <h2 class="form-title">Start for Free</h2>
+              <p class="form-subtitle">Create your developer account in minutes</p>
+            </div>
+
+            <!-- Social Authentication Buttons -->
+            <div class="social-group">
+              <button type="button" class="btn btn-social" id="googleSignup" aria-label="Sign up with Google">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                  <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                  <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"/>
+                  <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"/>
+                </svg>
+                <span>Google</span>
+              </button>
+              <button type="button" class="btn btn-social" id="githubSignup" aria-label="Sign up with GitHub">
+                <i data-lucide="github" class="social-icon"></i>
+                <span>GitHub</span>
+              </button>
+            </div>
+
+            <div class="divider">
+              <span>or sign up with email</span>
+            </div>
+
+            <!-- Signup Form Elements -->
+            <form id="signupForm" novalidate>
+              <div class="input-group">
+                <i data-lucide="user" class="input-icon"></i>
+                <input type="text" id="signupName" name="name" required placeholder=" " class="form-input">
+                <label for="signupName" class="form-label">Full Name</label>
+                <span class="error-msg" id="signupNameError"></span>
+              </div>
+
+              <div class="input-group">
+                <i data-lucide="mail" class="input-icon"></i>
+                <input type="email" id="signupEmail" name="email" required placeholder=" " class="form-input">
+                <label for="signupEmail" class="form-label">Email Address</label>
+                <span class="error-msg" id="signupEmailError"></span>
+              </div>
+
+              <div class="input-group">
+                <i data-lucide="lock" class="input-icon"></i>
+                <input type="password" id="signupPassword" name="password" required placeholder=" " class="form-input">
+                <label for="signupPassword" class="form-label">Password</label>
+                <button type="button" class="btn btn-toggle-password" id="toggleSignupPassword" aria-label="Toggle password visibility">
+                  <i data-lucide="eye" class="eye-icon"></i>
+                </button>
+                <span class="error-msg" id="signupPasswordError"></span>
+              </div>
+
+              <!-- Password Strength Meter -->
+              <div class="strength-meter-container">
+                <div class="strength-bar-wrapper">
+                  <div class="strength-bar" id="strengthBar"></div>
+                </div>
+                <div class="strength-text-wrapper">
+                  <span>Strength: </span>
+                  <span id="strengthText" class="strength-label">Too short</span>
+                </div>
+              </div>
+
+              <div class="form-options">
+                <label class="checkbox-container">
+                  <input type="checkbox" id="termsCheck" name="terms" required>
+                  <span class="checkmark"></span>
+                  <span class="checkbox-label">I agree to the <a href="#" class="inline-link">Terms of Service</a> & <a href="#" class="inline-link">Privacy Policy</a></span>
+                </label>
+                <span class="error-msg" id="termsError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="signupSubmitBtn">
+                <span>Create Account</span>
+                <i data-lucide="arrow-right" class="btn-arrow"></i>
+              </button>
+            </form>
+
+            <div class="form-footer">
+              <p>Already have an account? <a href="#" id="toLogin" class="toggle-link">Sign in instead</a></p>
+            </div>
+          </div>
+
+          <!-- FORGOT PASSWORD FORM -->
+          <div class="form-container hidden" id="forgotPasswordContainer">
+            <!-- STEP 1: Enter email -->
+            <div id="resetStepEmail" class="reset-step">
+              <div class="form-header">
+                <h2 class="form-title">Reset Password</h2>
+                <p class="form-subtitle">Enter your email to receive a 6-digit verification code</p>
+              </div>
+
+              <form id="forgotPasswordForm" novalidate>
+                <div class="input-group">
+                  <i data-lucide="mail" class="input-icon"></i>
+                  <input type="email" id="resetEmail" name="email" required placeholder=" " class="form-input">
+                  <label for="resetEmail" class="form-label">Email Address</label>
+                  <span class="error-msg" id="resetEmailError"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="resetEmailSubmitBtn">
+                  <span>Send Verification Code</span>
+                  <i data-lucide="send" class="btn-arrow"></i>
+                </button>
+              </form>
+
+              <div class="form-footer">
+                <p>Remember your password? <a href="#" id="backToLogin" class="toggle-link">Sign in instead</a></p>
+              </div>
+            </div>
+
+            <!-- STEP 2: Enter code & new password -->
+            <div id="resetStepNewPassword" class="reset-step hidden">
+              <div class="form-header">
+                <h2 class="form-title">Create New Password</h2>
+                <p class="form-subtitle">Enter the 6-digit code sent to your email and your new password</p>
+              </div>
+
+              <form id="newPasswordForm" novalidate>
+                <!-- Verification Code inputs -->
+                <div class="verification-group">
+                  <label class="group-label">Verification Code</label>
+                  <div class="verification-code-container" id="codeInputsContainer">
+                    <input type="text" maxlength="1" class="code-input" pattern="[0-9]*" inputmode="numeric" required aria-label="Digit 1">
+                    <input type="text" maxlength="1" class="code-input" pattern="[0-9]*" inputmode="numeric" required aria-label="Digit 2">
+                    <input type="text" maxlength="1" class="code-input" pattern="[0-9]*" inputmode="numeric" required aria-label="Digit 3">
+                    <input type="text" maxlength="1" class="code-input" pattern="[0-9]*" inputmode="numeric" required aria-label="Digit 4">
+                    <input type="text" maxlength="1" class="code-input" pattern="[0-9]*" inputmode="numeric" required aria-label="Digit 5">
+                    <input type="text" maxlength="1" class="code-input" pattern="[0-9]*" inputmode="numeric" required aria-label="Digit 6">
+                  </div>
+                  <span class="error-msg" id="codeValidationError"></span>
+                </div>
+
+                <div class="input-group">
+                  <i data-lucide="lock" class="input-icon"></i>
+                  <input type="password" id="newPassword" name="password" required placeholder=" " class="form-input">
+                  <label for="newPassword" class="form-label">New Password</label>
+                  <button type="button" class="btn btn-toggle-password" id="toggleNewPassword" aria-label="Toggle password visibility">
+                    <i data-lucide="eye" class="eye-icon"></i>
+                  </button>
+                  <span class="error-msg" id="newPasswordError"></span>
+                </div>
+
+                <!-- Password Strength Meter -->
+                <div class="strength-meter-container">
+                  <div class="strength-bar-wrapper">
+                    <div class="strength-bar" id="newStrengthBar"></div>
+                  </div>
+                  <div class="strength-text-wrapper">
+                    <span>Strength: </span>
+                    <span id="newStrengthText" class="strength-label">Too short</span>
+                  </div>
+                </div>
+
+                <div class="input-group">
+                  <i data-lucide="lock" class="input-icon"></i>
+                  <input type="password" id="confirmNewPassword" name="confirmPassword" required placeholder=" " class="form-input">
+                  <label for="confirmNewPassword" class="form-label">Confirm New Password</label>
+                  <button type="button" class="btn btn-toggle-password" id="toggleConfirmNewPassword" aria-label="Toggle password visibility">
+                    <i data-lucide="eye" class="eye-icon"></i>
+                  </button>
+                  <span class="error-msg" id="confirmNewPasswordError"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="resetPasswordSubmitBtn">
+                  <span>Verify & Reset Password</span>
+                  <i data-lucide="shield-check" class="btn-arrow"></i>
+                </button>
+              </form>
+
+              <div class="form-footer">
+                <p>Didn't get the code? <a href="#" id="resendCodeBtn" class="toggle-link">Resend Code</a></p>
+                <p style="margin-top: 12px;"><a href="#" id="backToLogin2" class="toggle-link">Back to Sign In</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Toast Notification Center -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Main Interaction Script -->
+  <script src="script.js"></script>
+</body>
+</html>
